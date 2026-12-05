@@ -4,6 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
+<meta name="description" content="Kryminalna zagadka logiczna: 11 osób na planie działki, jedna ofiara, jeden sprawca. Rozstaw wszystkich według zeznań i wskaż mordercę. Bez zgadywania. Polski / English.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Komenda Policji Działkowej">
+<meta property="og:title" content="Morderstwo na działce · akta sprawy RD-261204/AD">
+<meta property="og:description" content="Kryminalna zagadka logiczna: 11 osób na planie działki, jedna ofiara, jeden sprawca. Rozstaw wszystkich według zeznań i wskaż mordercę. Bez zgadywania. Polski / English.">
+<meta property="og:url" content="https://mastish.github.io/Adamurdoku/">
+<meta property="og:image" content="https://mastish.github.io/Adamurdoku/social.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teczka z napisem „Akta sprawy: Morderstwo na działce” i trzy zdjęcia dowodów: krasnal, grill i taczka.">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Morderstwo na działce · akta sprawy RD-261204/AD">
+<meta name="twitter:description" content="Kryminalna zagadka logiczna: 11 osób na planie działki, jedna ofiara, jeden sprawca. Rozstaw wszystkich według zeznań i wskaż mordercę. Bez zgadywania. Polski / English.">
+<meta name="twitter:image" content="https://mastish.github.io/Adamurdoku/social.jpg">
 <title data-i18n>Morderstwo na działce · akta sprawy RD-261204/AD</title>
 <script>/* język: zapisany wybór, potem ?lang=, potem język przeglądarki */
 (function () { var l = null; try { l = localStorage.getItem('dzialka-lang'); } catch (e) { /* bez zapisu */ }
@@ -419,6 +436,77 @@ body.replay .tok{cursor:default}
 .sus.guilty img{border-color:var(--red2);box-shadow:0 0 0 4px #c63a2d88,0 0 30px #c63a2d}
 .sus.dim{opacity:.25;filter:grayscale(1)}
 @keyframes susStamp{to{opacity:1;transform:translate(-50%,-50%) rotate(-14deg) scale(1)}}
+/* ---------- instrukcja obrazkowa: slajdy z małymi planszami ---------- */
+.ins-mod{max-width:470px}
+.ins{display:grid;gap:10px;text-align:center}
+.ins-k{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.ins-fig{display:grid;justify-items:center;align-content:center;gap:12px}
+.ins-tx h3{font-size:19px;letter-spacing:1px;margin:2px 0 6px;color:var(--red)}
+.ins-tx p{font-size:14.5px;line-height:1.5;margin:0;min-height:4.5em}
+.ins-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:2px}
+.ins-dots{display:flex;gap:5px}
+.ins-dots i{width:7px;height:7px;border-radius:50%;background:#26211c33}
+.ins-dots i.on{background:var(--red)}
+.ins-more{justify-self:center;border:none;background:none;text-decoration:underline;font-size:12.5px;color:var(--muted);padding:2px 4px}
+.dg{position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr);width:min(250px,64vw);aspect-ratio:1;container-type:inline-size}
+.dg.sm{width:min(196px,50vw)}
+.dg i{font-style:normal}
+.dg-c{position:relative;border:1px solid #26211c2e;background-color:#fffdf5;font-size:calc(100cqw / var(--n) * .5)}
+.dg-c.bt{border-top:2.5px solid var(--ink)}.dg-c.bl{border-left:2.5px solid var(--ink)}.dg-c.bb{border-bottom:2.5px solid var(--ink)}.dg-c.br{border-right:2.5px solid var(--ink)}
+.dg-c.z0{background-color:#e9eed6}.dg-c.z1{background-color:#f3e8cb}.dg-c.z2{background-color:#dfeae6}.dg-c.z3{background-color:#eedfce}
+.dg-c.zt{border:none;background:none}
+.dg-c.s-h{background-image:repeating-linear-gradient(135deg,#26211c2e 0 2px,#0000 2px 7px)}
+.dg-c.s-g{background-color:#bfe2c8;box-shadow:inset 0 0 0 2px #2f7d5799}
+.dg-c.s-r{background-color:#f4cfc6}
+.dg-p{position:absolute;inset:11%;border-radius:50%;border:2px solid var(--ink);box-shadow:0 1px 3px #0006;
+  background:radial-gradient(circle at 50% 37%,#5b4a3a 0 18%,#0000 19.5%),radial-gradient(ellipse 44% 34% at 50% 100%,#5b4a3a 0 97%,#0000 100%),#fffdf5}
+.dg-p.v{transform:rotate(90deg);border:2px dashed var(--red2);background-color:#eadfca;box-shadow:none}
+.dg-p.m{border-color:var(--red2);animation:dgPulse 1.3s ease-in-out infinite}
+.dg-p.m::after{content:'?';position:absolute;right:-22%;top:-22%;width:56%;height:56%;border-radius:50%;background:var(--red2);color:#fff;font-weight:700;font-size:.62em;display:grid;place-items:center}
+.dg-p[data-l]{background:#fffdf5;display:grid;place-items:center;font-weight:700;font-size:1.05em}
+.dg-p[data-l]::before{content:attr(data-l)}
+.dg-o{position:absolute;inset:8%;background:var(--ic) center/contain no-repeat;filter:drop-shadow(0 1px 1px #0005)}
+.dg-m{position:absolute;right:3%;top:3%;width:44%;height:44%;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.62em;line-height:1;box-shadow:0 1px 2px #0006}
+.dg-m.bad{background:var(--red2)}.dg-m.ok{background:var(--green)}
+.dg-c>.dg-m{inset:24%;width:auto;height:auto;font-size:.8em;animation:pop .45s both;animation-delay:calc(var(--i,0) * .1s)}
+.dg-x{position:absolute;inset:0;display:grid;place-items:center;font-size:1.25em;color:var(--pencil);opacity:.8;animation:pop .4s both;animation-delay:calc(.3s + var(--i,0) * .4s)}
+.dg-note{position:absolute;left:9%;top:7%;font-size:.5em;line-height:1.2;font-weight:700;color:var(--pencil);text-align:left;animation:pop .4s 1.6s both}
+.dg-f{position:absolute;left:0;top:0;width:calc(100% / var(--n));height:calc(100% / var(--n));font-size:calc(100cqw / var(--n) * .5);
+  transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%));pointer-events:none}
+.dg-f svg{position:absolute;inset:12%;width:76%;height:76%}
+.dg-f.mv{animation:dgMv 5.2s ease-in-out infinite}
+.dg-f.a1{animation:dgA1 5.2s infinite}
+.dg-f.a2{animation:dgA2 5.2s infinite}
+.dg-t{position:absolute;inset:20%;border-radius:50%;background:#f0bf2e99;box-shadow:0 0 0 2px #f0bf2e,0 0 0 7px #f0bf2e44}
+.dg-f.tap{animation:dgTap 4.8s ease-in-out infinite}
+.dg-f.sel{animation:dgSel 4.8s infinite}
+.dg-f.sel::before{content:'';position:absolute;inset:6%;border-radius:50%;box-shadow:0 0 0 3px var(--gold),0 0 10px var(--gold)}
+.dg-f.app{animation:dgApp 4.8s infinite}
+.dg-btn{border:2px solid var(--red);color:var(--red);background:#fffdf5;font-weight:700;letter-spacing:1px;font-size:14px;padding:7px 16px;box-shadow:2px 2px 0 var(--red);animation:dgBtn 1.5s ease-in-out infinite}
+.dg-card{position:relative;width:min(250px,64vw);aspect-ratio:1.5;container-type:inline-size;background:#fffdf5;border:1.5px solid var(--ink);box-shadow:3px 4px 0 #0002;
+  padding:7%;display:grid;grid-template-columns:32% 1fr;gap:7%;text-align:left;margin-right:26px}
+.dg-card .ph{position:relative;align-self:start;aspect-ratio:1;background:#d9d0bc;border:1px solid #0005}
+.dg-card .ph::after{content:'';position:absolute;left:10%;right:10%;bottom:-24%;height:15%;background:var(--ink)}
+.dg-card .ln{display:grid;gap:calc(100cqw * .04);align-content:start;padding-top:3%}
+.dg-card .ln i{display:block;height:calc(100cqw * .034);background:#26211c59;border-radius:1px}
+.dg-card .ln i:first-child{width:55%;background:var(--red)}
+.dg-card .ln i:last-child{width:68%}
+.dg-card em{position:absolute;left:100%;top:14%;writing-mode:vertical-rl;background:var(--ink);color:#fffdf5;font-style:normal;font-weight:700;font-size:11px;letter-spacing:1.5px;
+  padding:8px 4px;border-radius:0 6px 6px 0;animation:dgTab 2.2s ease-in-out infinite}
+.dg-card kbd{position:absolute;right:6%;bottom:7%;font:inherit;font-size:12px;font-weight:700;border:1px solid var(--muted);border-bottom-width:2px;border-radius:3px;padding:0 6px;background:#fffdf5}
+@keyframes dgPulse{50%{box-shadow:0 0 0 5px #c63a2d55}}
+@keyframes dgBtn{50%{box-shadow:2px 2px 0 var(--red),0 0 0 7px #a3231b22}}
+@keyframes dgTab{50%{transform:translateX(6px)}}
+@keyframes dgMv{0%{opacity:0;transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%))}5%,40%{opacity:1;transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%))}
+  52%,94%{opacity:1;transform:translate(calc(var(--c2) * 100%),calc(var(--r2) * 100%))}100%{opacity:0;transform:translate(calc(var(--c2) * 100%),calc(var(--r2) * 100%))}}
+@keyframes dgA1{0%,7%{opacity:0;scale:.3}13%,38%{opacity:1;scale:1}44%,100%{opacity:0;scale:.3}}
+@keyframes dgA2{0%,56%{opacity:0;scale:.3}62%,93%{opacity:1;scale:1}100%{opacity:0;scale:.3}}
+@keyframes dgTap{0%{opacity:0;transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%)) scale(1.6)}8%{opacity:1;transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%)) scale(1)}
+  13%{opacity:1;transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%)) scale(.7)}19%,28%{opacity:1;transform:translate(calc(var(--c) * 100%),calc(var(--r) * 100%)) scale(1)}
+  46%{opacity:1;transform:translate(calc(var(--c2) * 100%),calc(var(--r2) * 100%)) scale(1)}51%{opacity:1;transform:translate(calc(var(--c2) * 100%),calc(var(--r2) * 100%)) scale(.7)}
+  57%{opacity:1;transform:translate(calc(var(--c2) * 100%),calc(var(--r2) * 100%)) scale(1)}68%,100%{opacity:0;transform:translate(calc(var(--c2) * 100%),calc(var(--r2) * 100%)) scale(1.5)}}
+@keyframes dgSel{0%,12%{opacity:0}16%,50%{opacity:1}56%,100%{opacity:0}}
+@keyframes dgApp{0%,50%{opacity:0;scale:.3}56%{opacity:1;scale:1.12}60%,94%{opacity:1;scale:1}100%{opacity:0;scale:1}}
 .bday{text-align:center}
 .bday .bd-ph{width:150px;height:150px;border-radius:50%;margin:4px auto 12px;border:4px solid #fffdf5;box-shadow:0 0 0 3px var(--gold),0 10px 24px #0006;overflow:hidden;animation:pop .6s both}
 .bday .bd-ph img{width:100%;height:100%;object-fit:cover}
@@ -631,6 +719,15 @@ body.akta-open #snd,body.akta-open #drawerTab{display:none}
   .a2-stamp{font-size:11px}
   .a2-nav .tb{padding:7px 10px;font-size:12.5px}
   .a2-nav .tb.report{white-space:normal;min-width:0;flex:0 1 auto;line-height:1.2;text-align:center}
+  .ins{gap:8px}
+  .dg,.dg-card{width:min(230px,62vw)}
+  .dg.sm{width:min(180px,48vw)}
+  .ins-tx h3{font-size:17px}
+  .ins-tx p{font-size:13.5px;line-height:1.45;min-height:5.8em}
+  .ins-nav{gap:6px}
+  .ins-nav .tb{padding:7px 9px;font-size:12.5px;white-space:nowrap}
+  .ins-dots{gap:3px;flex:0 1 auto;min-width:0}
+  .ins-dots i{width:6px;height:6px;flex:none}
   .bday .bd-ph{width:106px;height:106px;margin:0 auto 8px}
   .bday h3{font-size:20px;margin-bottom:6px}
   .bday p{font-size:13.5px;line-height:1.45;margin:6px 0}
@@ -659,6 +756,16 @@ body.akta-open #snd,body.akta-open #drawerTab{display:none}
   .a2-cover,.a2-kom{grid-column:1 / -1}
   .a2-cover{padding:12px 4px 6px}.a2-cover h2{font-size:22px}
   .a2-nav{margin-top:6px}
+  .ins-mod{max-width:620px}
+  .ins{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"k more" "fig tx" "nav nav";gap:6px 18px;text-align:left;align-items:center}
+  .ins-k{grid-area:k}.ins-more{grid-area:more;justify-self:end;padding-right:34px}.ins-fig{grid-area:fig}.ins-tx{grid-area:tx}.ins-nav{grid-area:nav}
+  .dg,.dg-card{width:min(172px,54vh)}
+  .dg.sm{width:min(128px,40vh)}
+  .ins-fig{gap:7px}
+  .dg-btn{font-size:11.5px;padding:4px 10px}
+  .ins-tx h3{font-size:17px;margin:0 0 5px}
+  .ins-tx p{font-size:13.5px;line-height:1.45;min-height:0}
+  .ins-nav .tb{padding:6px 12px;font-size:12.5px}
   .bday:has(.bd-ph){display:grid;grid-template-columns:150px minmax(0,1fr);column-gap:18px;text-align:left;align-items:start}
   .bday .bd-ph{grid-row:1 / span 2;width:96px;height:96px;margin:2px auto 0}
   .bday:has(.bd-ph)>:not(.bd-ph){grid-column:2}
@@ -674,7 +781,7 @@ body.akta-open #snd,body.akta-open #drawerTab{display:none}
   .tk-txt i{font-size:11.5px;margin-top:0}
   .bday:has(.bd-ph) .btns{justify-content:flex-start!important}
 }
-@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}.tk-btn,.tk-btn *{animation:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}.tk-btn,.tk-btn *,.ins-fig *{animation:none!important}.dg-f.mv,.dg-f.app{transform:translate(calc(var(--c2,var(--c)) * 100%),calc(var(--r2,var(--r)) * 100%))}.dg-f.a1,.dg-f.tap,.dg-f.sel{display:none}}
 </style>
 </head>
 <body>
@@ -793,7 +900,7 @@ const ORDER = D.order, SUSPECTS = ORDER.filter(p => p !== VICTIM);
 
 /* ================= język (PL/EN): klucze postaci zostają polskie, angielski to tylko warstwa wyświetlania ================= */
 const LANG = document.documentElement.lang === 'en' ? 'en' : 'pl', EN = LANG === 'en';
-const UI_EN = {"Morderstwo na działce · akta sprawy RD-261204/AD": "Murder on the Allotment · case file RD-261204/AD", "Otwórz akta sprawy": "Open the case file", "Komenda Policji Działkowej": "Allotment Police HQ", "Wydział do spraw zabójstw urodzinowych": "Birthday Homicide Division", "AKTA SPRAWY": "CASE FILE", "Morderstwo na działce": "Murder on the Allotment", "Pokrzywdzony": "Victim", "Adam, solenizant": "Adam, birthday boy", "Prowadzący": "In charge", "detektyw Adam": "Detective Adam", "Podejrzanych": "Suspects", "Otwórz akta": "Open the file", "Sygn. akt": "Case ref.", "Egz. nr 1 · do rąk własnych": "Copy no. 1 · addressee only", "h1": "MURDER <span>ON THE ALLOTMENT<\/span>", "Akta sprawy": "Case file", "tag": "Exhibit No. 1<span class=\"tag-x\"> · plan of the scene<\/span>", "Najedź albo kliknij pole planu.": "Hover over or tap a square on the plan.", "z 11 na planie": "of 11 on the plan", "Zajęte wiersze i kolumny dostają kreskowanie": "Rows and columns that are taken get hatched", "kreskuj zajęte": "hatch taken", "Wolne pola w zajętych wierszach i kolumnach dostają szary krzyżyk": "Empty squares in taken rows and columns get a grey cross", "iksuj zajęte": "cross out taken", "Wygasza zdjęciowe tło planu, zostają granice stref i przedmioty": "Fades the photo background of the plan; zone borders and objects stay", "wysoki kontrast": "high contrast", "Osoby do rozstawienia": "People to place", "Tryb pracy": "Mode", "Kliknięcie pola stawia wybraną osobę": "Tapping a square places the selected person", "Postacie": "People", "Kliknięcie pola zapisuje ołówkiem skrót wybranej osoby (klawisz O)": "Tapping a square pencils in the selected person’s code (O key)", "✎ Ołówek": "✎ Pencil", "Cofnij (Ctrl+Z)": "Undo (Ctrl+Z)", "↶ Cofnij": "↶ Undo", "Ponów (Ctrl+Y)": "Redo (Ctrl+Y)", "↷ Ponów": "↷ Redo", "Zmaż wszystkie krzyżyki i notatki ołówkiem": "Erase all crosses and pencil notes", "Zmaż notatki": "Clear notes", "Zdejmij wszystkich z planu i zmaż notatki": "Take everyone off the plan and erase the notes", "Instrukcja": "Rules", "Finał sprawy ▶": "Case finale ▶", "Złóż wniosek": "Name the murderer", "note": "<b>OFFICIAL NOTE.<\/b> Adam’s birthday on the allotment. The barbecue in the chill corner is dying down, the cake is waiting in the shed, and the guests have wandered round the garden: someone went to the compost, someone under the fruit trees. As usual, the neighbour was pushing his wheelbarrow along the lane, and a tramp was walking along the fence with his own barbecue. When it was time to sing “Happy Birthday”, the birthday boy did not get up. Work out who stood where, and name the murderer.", "Kartoteka podejrzanych": "Suspect files", "11 osób · 1 sprawca": "11 people · 1 murderer", "Spis przedmiotów": "List of objects", "kliknij, a pokażę je na planie": "click one to see it on the plan", "Wszystkiego najlepszego, detektywie! Rozwiązanie jest tylko jedno i da się do niego dojść bez zgadywania.": "Happy birthday, detective! There is only one solution, and you can reach it without guessing.", "Raport końcowy": "Final report", "◀ Wstecz": "◀ Back", "❚❚ Pauza": "❚❚ Pause", "Dalej ▶": "Next ▶", "Do końca": "To the end", "Zamknij raport": "Close report", "Kartoteka: szybki podgląd": "Case files: quick view", "Kartoteka: szybki podgląd zeznań i pozycji (klawisz K)": "Case files: quick view of statements and positions (K key)", "Kartoteka": "Case files", "zeznania i pozycje na planie": "statements and positions on the plan", "Zamknij kartotekę": "Close the case files", "Przebieg śledztwa": "Course of the investigation", " · nie zgadza się": " · doesn’t fit", "Dźwięk: włączony (kliknij, żeby wyciszyć)": "Sound: on (click to mute)", "Dźwięk: wyciszony (kliknij, żeby włączyć)": "Sound: off (click to turn on)", "Wycisz dźwięki": "Mute sounds", "Włącz dźwięki": "Turn sounds on", "osoby": "person", "osób": "people", "Cofnięte.": "Undone.", "Przywrócone.": "Redone.", "Zdejmij z planu": "Remove from plan", "Zdejmij: {0}": "Remove: {0}", "{0}: wybierz, potem kliknij pole planu": "{0}: select, then tap a square on the plan", "Karta ewidencyjna nr {0} · {1}": "Record card no. {0} · {1}", "pokrzywdzony": "victim", "osoba z listy": "on the list", "Ustalenia": "Findings", "Zeznanie": "Statement", "Ofiara": "Victim", "Nie zgadza się": "Doesn’t fit", "ofiara": "victim", "poza planem": "off the plan", "Na planie · {0}": "On the plan · {0}", "jeszcze poza planem": "not on the plan yet", "Tryb ołówka: wybierz osobę i klikaj pola, żeby zapisać jej skrót. Kliknięcie bez wybranej osoby stawia lub zmazuje ✕.": "Pencil mode: pick a person and tap squares to note their code. Tapping with nobody selected adds or erases a ✕.", "Wybierz osobę (zdjęcie albo karta), potem kliknij pole planu. Kliknięcie pustego pola bez wybranej osoby skreśla je ✕.": "Pick a person (photo or card), then tap a square on the plan. Tapping an empty square with nobody selected crosses it out ✕.", "Tu jest {0}. Na polu z przedmiotem nikt nie stoi.": "That square has an object ({0}). Nobody stands on a square with an object.", "{0} zdjęty z planu.": "{0} taken off the plan.", "Nie ma czego zmazywać.": "Nothing to erase.", "Notatki zmazane. Cofnij, jeśli to pomyłka.": "Notes erased. Undo if that was a mistake.", "Zacząć od nowa?": "Start over?", "Wszyscy zejdą z planu, a notatki znikną. Da się to cofnąć przyciskiem „Cofnij”.": "Everyone leaves the plan and the notes disappear. You can reverse this with the “Undo” button.", "Od nowa": "Start over", "Zamknij": "Close", "Zostaw": "Cancel", "rules": "<h3>Rules for the detective in charge<\/h3>\n  <ol>\n    <li>Each row and each column has exactly one person in it. The victim counts too.<\/li>\n    <li>Nobody stands on a square with an object.<\/li>\n    <li>The victim was alone in their zone with exactly one suspect. That suspect is the murderer.<\/li>\n    <li>“Next to” means on a square that shares a side, in the same zone. Diagonals and squares across a zone border do not count.<\/li>\n    <li>North is the top of the plan. “South-east of X” means in any lower row and in any column further right than X.<\/li>\n    <li>Thick lines separate the zones.<\/li>\n  <\/ol>\n  <h3 style=\"font-size:17px;margin-top:16px\">How it works<\/h3>\n  <ol>\n    <li>Tap a person’s photo (under the plan or in the case files), then a square on the plan. You can also drag a photo onto the plan: with a mouse straight away, with a finger after a short press (near the edge of the screen the page scrolls by itself).<\/li>\n    <li>Tapping an empty square when nobody is selected adds a cross ✕. Tap it again to erase it.<\/li>\n    <li><b>Pencil<\/b> (<span class=\"k\">O<\/span> key): the selected person is not placed on the plan but leaves their code in the square, e.g. AN. Tap again to erase it.<\/li>\n    <li>Take a person off the plan with the red ✕ by their photo, the “Remove from plan” button, the <span class=\"k\">Delete<\/span> key, or by dragging them off the plan.<\/li>\n    <li>Placing a person on a taken square swaps the two.<\/li>\n    <li><span class=\"k\">Ctrl+Z<\/span> undoes, <span class=\"k\">Ctrl+Y<\/span> redoes. Your progress is saved automatically in this browser.<\/li>\n    <li>When everyone is on the plan, press <b>Name the murderer<\/b>.<\/li>\n  <\/ol>", "Brakuje jeszcze {0} {1} na planie: {2}.": "{0} {1} still missing from the plan: {2}.", "Wniosek odrzucony": "Rejected", "Dwie osoby stoją w jednym wierszu albo w jednej kolumnie. Zaznaczyłem je na czerwono.": "Two people share a row or a column. They are marked in red.", "Prokurator odrzuca wniosek. {0}: {1}.": "The prosecutor turns it down. {0}: {1}.", "Nie zgadza się zeznanie": "Statement that doesn’t fit", "Nie zgadzają się zeznania": "Statements that don’t fit", "{0} (zasada ofiary)": "{0} (victim rule)", "Coś się nie zgadza. Sprawdź jeszcze raz zasady.": "Something doesn’t add up. Check the rules again.", "Zgadza się": "Correct", "rozstawienie potwierdzone": "positions confirmed", "Rozstawienie zgadza się": "Positions confirmed", "Kto zabił Adama?": "Who killed Adam?", "Wskaż osobę, która była z ofiarą sam na sam w jej strefie.": "Pick the person who was alone with the victim in the victim’s zone.", "Sprawca": "Murderer", "Później": "Later", "Zamknij sprawę ▶": "Close the case ▶", "Alibi": "Alibi", "{0} ma alibi. Kto stał z Adamem w jego strefie?": "{0} has an alibi. Who was with Adam in his zone?", "↺ Od początku": "↺ From the start", "▶ Odtwarzaj": "▶ Play", "Krok {0} z {1}": "Step {0} of {1}", "Sprawa zamknięta": "Case closed", "sprawca: {0}": "murderer: {0}", "Brawo, detektywie!": "Well done, detective!", "Tylko dla detektywa, który zamknął sprawę": "Only for the detective who closed the case", "Rozwiązanie krok po kroku ▶": "Solution, step by step ▶", "Tak to wyglądało krok po kroku.": "Here is how it happened, step by step.", "Obejrzyj jeszcze raz": "Watch again", "Tajne akta": "Secret file", "Wróć do planu": "Back to the plan", "Odszyfrowuję akta…": "Decrypting the file…", "Zamknij akta": "Close the file", "‹ Wstecz": "‹ Back", "Ściśle tajne": "Top secret", "Komunikat Komendy": "Notice from HQ", "{0} kadrów": "{0} frames", "Kadr {0} z {1}": "Frame {0} of {1}", "Koniec akt": "End of file", "Otwórz akta ›": "Open the file ›", "Dalej ›": "Next ›", "Wczytałem twój zapisany postęp.": "Loaded your saved progress."};
+const UI_EN = {"Morderstwo na działce · akta sprawy RD-261204/AD": "Murder on the Allotment · case file RD-261204/AD", "Otwórz akta sprawy": "Open the case file", "Komenda Policji Działkowej": "Allotment Police HQ", "Wydział do spraw zabójstw urodzinowych": "Birthday Homicide Division", "AKTA SPRAWY": "CASE FILE", "Morderstwo na działce": "Murder on the Allotment", "Pokrzywdzony": "Victim", "Adam, solenizant": "Adam, birthday boy", "Prowadzący": "In charge", "detektyw Adam": "Detective Adam", "Podejrzanych": "Suspects", "Otwórz akta": "Open the file", "Sygn. akt": "Case ref.", "Egz. nr 1 · do rąk własnych": "Copy no. 1 · addressee only", "h1": "MURDER <span>ON THE ALLOTMENT<\/span>", "Akta sprawy": "Case file", "tag": "Exhibit No. 1<span class=\"tag-x\"> · plan of the scene<\/span>", "Najedź albo kliknij pole planu.": "Hover over or tap a square on the plan.", "z 11 na planie": "of 11 on the plan", "Zajęte wiersze i kolumny dostają kreskowanie": "Rows and columns that are taken get hatched", "kreskuj zajęte": "hatch taken", "Wolne pola w zajętych wierszach i kolumnach dostają szary krzyżyk": "Empty squares in taken rows and columns get a grey cross", "iksuj zajęte": "cross out taken", "Wygasza zdjęciowe tło planu, zostają granice stref i przedmioty": "Fades the photo background of the plan; zone borders and objects stay", "wysoki kontrast": "high contrast", "Osoby do rozstawienia": "People to place", "Tryb pracy": "Mode", "Kliknięcie pola stawia wybraną osobę": "Tapping a square places the selected person", "Postacie": "People", "Kliknięcie pola zapisuje ołówkiem skrót wybranej osoby (klawisz O)": "Tapping a square pencils in the selected person’s code (O key)", "✎ Ołówek": "✎ Pencil", "Cofnij (Ctrl+Z)": "Undo (Ctrl+Z)", "↶ Cofnij": "↶ Undo", "Ponów (Ctrl+Y)": "Redo (Ctrl+Y)", "↷ Ponów": "↷ Redo", "Zmaż wszystkie krzyżyki i notatki ołówkiem": "Erase all crosses and pencil notes", "Zmaż notatki": "Clear notes", "Zdejmij wszystkich z planu i zmaż notatki": "Take everyone off the plan and erase the notes", "Instrukcja": "Rules", "Finał sprawy ▶": "Case finale ▶", "Złóż wniosek": "Name the murderer", "note": "<b>OFFICIAL NOTE.<\/b> Adam’s birthday on the allotment. The barbecue in the chill corner is dying down, the cake is waiting in the shed, and the guests have wandered round the garden: someone went to the compost, someone under the fruit trees. As usual, the neighbour was pushing his wheelbarrow along the lane, and a tramp was walking along the fence with his own barbecue. When it was time to sing “Happy Birthday”, the birthday boy did not get up. Work out who stood where, and name the murderer.", "Kartoteka podejrzanych": "Suspect files", "11 osób · 1 sprawca": "11 people · 1 murderer", "Spis przedmiotów": "List of objects", "kliknij, a pokażę je na planie": "click one to see it on the plan", "Wszystkiego najlepszego, detektywie! Rozwiązanie jest tylko jedno i da się do niego dojść bez zgadywania.": "Happy birthday, detective! There is only one solution, and you can reach it without guessing.", "Raport końcowy": "Final report", "◀ Wstecz": "◀ Back", "❚❚ Pauza": "❚❚ Pause", "Dalej ▶": "Next ▶", "Do końca": "To the end", "Zamknij raport": "Close report", "Kartoteka: szybki podgląd": "Case files: quick view", "Kartoteka: szybki podgląd zeznań i pozycji (klawisz K)": "Case files: quick view of statements and positions (K key)", "Kartoteka": "Case files", "zeznania i pozycje na planie": "statements and positions on the plan", "Zamknij kartotekę": "Close the case files", "Przebieg śledztwa": "Course of the investigation", " · nie zgadza się": " · doesn’t fit", "Dźwięk: włączony (kliknij, żeby wyciszyć)": "Sound: on (click to mute)", "Dźwięk: wyciszony (kliknij, żeby włączyć)": "Sound: off (click to turn on)", "Wycisz dźwięki": "Mute sounds", "Włącz dźwięki": "Turn sounds on", "osoby": "person", "osób": "people", "Cofnięte.": "Undone.", "Przywrócone.": "Redone.", "Zdejmij z planu": "Remove from plan", "Zdejmij: {0}": "Remove: {0}", "{0}: wybierz, potem kliknij pole planu": "{0}: select, then tap a square on the plan", "Karta ewidencyjna nr {0} · {1}": "Record card no. {0} · {1}", "pokrzywdzony": "victim", "osoba z listy": "on the list", "Ustalenia": "Findings", "Zeznanie": "Statement", "Ofiara": "Victim", "Nie zgadza się": "Doesn’t fit", "ofiara": "victim", "poza planem": "off the plan", "Na planie · {0}": "On the plan · {0}", "jeszcze poza planem": "not on the plan yet", "Tryb ołówka: wybierz osobę i klikaj pola, żeby zapisać jej skrót. Kliknięcie bez wybranej osoby stawia lub zmazuje ✕.": "Pencil mode: pick a person and tap squares to note their code. Tapping with nobody selected adds or erases a ✕.", "Wybierz osobę (zdjęcie albo karta), potem kliknij pole planu. Kliknięcie pustego pola bez wybranej osoby skreśla je ✕.": "Pick a person (photo or card), then tap a square on the plan. Tapping an empty square with nobody selected crosses it out ✕.", "Tu jest {0}. Na polu z przedmiotem nikt nie stoi.": "That square has an object ({0}). Nobody stands on a square with an object.", "{0} zdjęty z planu.": "{0} taken off the plan.", "Nie ma czego zmazywać.": "Nothing to erase.", "Notatki zmazane. Cofnij, jeśli to pomyłka.": "Notes erased. Undo if that was a mistake.", "Zacząć od nowa?": "Start over?", "Wszyscy zejdą z planu, a notatki znikną. Da się to cofnąć przyciskiem „Cofnij”.": "Everyone leaves the plan and the notes disappear. You can reverse this with the “Undo” button.", "Od nowa": "Start over", "Zamknij": "Close", "Zostaw": "Cancel", "rules": "<h3>Rules for the detective in charge<\/h3>\n  <ol>\n    <li>Each row and each column has exactly one person in it. The victim counts too.<\/li>\n    <li>Nobody stands on a square with an object.<\/li>\n    <li>The victim was alone in their zone with exactly one suspect. That suspect is the murderer.<\/li>\n    <li>“Next to” means on a square that shares a side, in the same zone. Diagonals and squares across a zone border do not count.<\/li>\n    <li>North is the top of the plan. “South-east of X” means in any lower row and in any column further right than X.<\/li>\n    <li>Thick lines separate the zones.<\/li>\n  <\/ol>\n  <h3 style=\"font-size:17px;margin-top:16px\">How it works<\/h3>\n  <ol>\n    <li>Tap a person’s photo (under the plan or in the case files), then a square on the plan. You can also drag a photo onto the plan: with a mouse straight away, with a finger after a short press (near the edge of the screen the page scrolls by itself).<\/li>\n    <li>Tapping an empty square when nobody is selected adds a cross ✕. Tap it again to erase it.<\/li>\n    <li><b>Pencil<\/b> (<span class=\"k\">O<\/span> key): the selected person is not placed on the plan but leaves their code in the square, e.g. AN. Tap again to erase it.<\/li>\n    <li>Take a person off the plan with the red ✕ by their photo, the “Remove from plan” button, the <span class=\"k\">Delete<\/span> key, or by dragging them off the plan.<\/li>\n    <li>Placing a person on a taken square swaps the two.<\/li>\n    <li><span class=\"k\">Ctrl+Z<\/span> undoes, <span class=\"k\">Ctrl+Y<\/span> redoes. Your progress is saved automatically in this browser.<\/li>\n    <li>When everyone is on the plan, press <b>Name the murderer<\/b>.<\/li>\n  <\/ol>", "Brakuje jeszcze {0} {1} na planie: {2}.": "{0} {1} still missing from the plan: {2}.", "Wniosek odrzucony": "Rejected", "Dwie osoby stoją w jednym wierszu albo w jednej kolumnie. Zaznaczyłem je na czerwono.": "Two people share a row or a column. They are marked in red.", "Prokurator odrzuca wniosek. {0}: {1}.": "The prosecutor turns it down. {0}: {1}.", "Nie zgadza się zeznanie": "Statement that doesn’t fit", "Nie zgadzają się zeznania": "Statements that don’t fit", "{0} (zasada ofiary)": "{0} (victim rule)", "Coś się nie zgadza. Sprawdź jeszcze raz zasady.": "Something doesn’t add up. Check the rules again.", "Zgadza się": "Correct", "rozstawienie potwierdzone": "positions confirmed", "Rozstawienie zgadza się": "Positions confirmed", "Kto zabił Adama?": "Who killed Adam?", "Wskaż osobę, która była z ofiarą sam na sam w jej strefie.": "Pick the person who was alone with the victim in the victim’s zone.", "Sprawca": "Murderer", "Później": "Later", "Zamknij sprawę ▶": "Close the case ▶", "Alibi": "Alibi", "{0} ma alibi. Kto stał z Adamem w jego strefie?": "{0} has an alibi. Who was with Adam in his zone?", "↺ Od początku": "↺ From the start", "▶ Odtwarzaj": "▶ Play", "Krok {0} z {1}": "Step {0} of {1}", "Sprawa zamknięta": "Case closed", "sprawca: {0}": "murderer: {0}", "Brawo, detektywie!": "Well done, detective!", "Tylko dla detektywa, który zamknął sprawę": "Only for the detective who closed the case", "Rozwiązanie krok po kroku ▶": "Solution, step by step ▶", "Tak to wyglądało krok po kroku.": "Here is how it happened, step by step.", "Obejrzyj jeszcze raz": "Watch again", "Tajne akta": "Secret file", "Wróć do planu": "Back to the plan", "Odszyfrowuję akta…": "Decrypting the file…", "Zamknij akta": "Close the file", "‹ Wstecz": "‹ Back", "Ściśle tajne": "Top secret", "Komunikat Komendy": "Notice from HQ", "{0} kadrów": "{0} frames", "Kadr {0} z {1}": "Frame {0} of {1}", "Koniec akt": "End of file", "Otwórz akta ›": "Open the file ›", "Dalej ›": "Next ›", "Wczytałem twój zapisany postęp.": "Loaded your saved progress.", "Instrukcja · {0} z {1}": "Rules · {0} of {1}", "Pełna instrukcja tekstem": "Full rules as text", "Do dzieła ▶": "Let’s go ▶", "Jedna osoba w wierszu i w kolumnie": "One person per row and column", "W każdym wierszu i w każdej kolumnie stoi dokładnie jedna postać. Ofiara też się liczy.": "Each row and each column has exactly one person in it. The victim counts too.", "Na przedmiotach nikt nie stoi": "Nobody stands on an object", "Pole z przedmiotem jest zajęte. Postać może stanąć tylko na pustym polu.": "A square with an object is taken. A person can only stand on an empty square.", "„Obok” znaczy bokiem": "“Next to” means side by side", "„Obok” to pole stykające się bokiem i leżące w tej samej strefie. Po skosie i przez granicę strefy się nie liczy.": "“Next to” is a square that shares a side and lies in the same zone. Diagonals and squares across a zone border do not count.", "Północ jest u góry": "North is at the top", "„Na południowy wschód od X” znaczy: w dowolnym niższym wierszu i w dowolnej kolumnie bardziej na prawo niż X.": "“South-east of X” means in any lower row and in any column further right than X.", "Kto zabił": "Who did it", "Ofiara była w swojej strefie sam na sam z dokładnie jednym podejrzanym. To on jest mordercą. Strefy oddzielają grube linie.": "The victim was alone in their zone with exactly one suspect. That suspect is the murderer. Thick lines separate the zones.", "Stawianie na planie": "Placing people on the plan", "Kliknij zdjęcie osoby, potem pole planu. Możesz też przeciągnąć zdjęcie: myszką od razu, palcem po krótkim przytrzymaniu.": "Tap a person’s photo, then a square on the plan. You can also drag the photo: with a mouse straight away, with a finger after a short press.", "Krzyżyki i ołówek": "Crosses and the pencil", "Kliknięcie pustego pola stawia krzyżyk. Z włączonym ołówkiem wybrana osoba zostawia w polu swój skrót, np. AN.": "Tapping an empty square adds a cross. With the pencil on, the selected person leaves their code in the square, e.g. AN.", "Zeznania": "Statements", "Każda osoba ma swoje zeznanie. Zeznania i pozycje podejrzysz w Kartotece: zakładka przy prawej krawędzi albo klawisz K.": "Everyone has a statement. You can check statements and positions in the Case files: the tab on the right edge or the K key.", "Finał": "The finale", "Gdy wszyscy stoją na planie, kliknij „Złóż wniosek”. Jeśli coś się nie zgadza, gra pokaże, czyje zeznanie. Jeśli wszystko pasuje, wskazujesz mordercę.": "When everyone is on the plan, tap “Name the murderer”. If something is wrong, the game shows whose statement it is. If it all fits, you name the murderer."};
 const has = (o, k) => !!o && Object.prototype.hasOwnProperty.call(o, k);
 /* T('polski tekst', a, b) → tekst w bieżącym języku; {0}, {1} podstawia parametry; brak klucza = tekst polski */
 function T(s, ...a) {
@@ -1547,7 +1654,91 @@ function confirmBox(title, text, okLabel, onOk) {
   m.querySelector('[data-a=no]').onclick = () => closeModal(m);
   m.querySelector('[data-a=ok]').onclick = () => { closeModal(m); onOk(); };
 }
+/* ================= Instrukcja obrazkowa ================= */
+const DG_OB = { t: 'drzewo', k: 'krasnal', c: 'kompostownik', g: 'grill', b: 'krzak' };
+/* mała plansza poglądowa: znak na pole ('.' puste, P osoba, Q osoba „X”, V ofiara, S sprawca, x krzyżyk gracza, n notatka ołówkiem,
+   X znaczek „źle”, v znaczek „dobrze”, litery z DG_OB = przedmioty); o.z strefy (t = zasobnik pod planem), o.s podkład (h kreski, g zielony, r czerwony) */
+function dgBoard(rows, o = {}) {
+  const n = rows.length, z = o.z || rows.map(() => '0'.repeat(n)), s = o.s || [];
+  let h = '', k = 0;
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) {
+    const ch = rows[r][c], zz = z[r][c], sh = (s[r] || '')[c] || '.', cls = ['dg-c', 'z' + zz];
+    if (r === 0 || z[r - 1][c] !== zz) cls.push('bt');
+    if (c === 0 || z[r][c - 1] !== zz) cls.push('bl');
+    if (r === n - 1 || z[r + 1][c] !== zz) cls.push('bb');
+    if (c === n - 1 || z[r][c + 1] !== zz) cls.push('br');
+    if (sh !== '.') cls.push('s-' + sh);
+    const inner = DG_OB[ch] ? `<i class="dg-o o-${DG_OB[ch]}"></i>` : ({
+      P: '<i class="dg-p"></i>', Q: '<i class="dg-p" data-l="X"></i>', V: '<i class="dg-p v"></i>', S: '<i class="dg-p m"></i>',
+      x: `<i class="dg-x" style="--i:${k}">✕</i>`, n: '<i class="dg-note">AN<br>WI</i>',
+      X: `<i class="dg-m bad" style="--i:${k}">✕</i>`, v: `<i class="dg-m ok" style="--i:${k}">✓</i>` })[ch] || '';
+    if ('xXv'.includes(ch)) k++;
+    h += `<div class="${cls.join(' ')}">${inner}</div>`;
+  }
+  return `<div class="dg ${o.cls || ''}" style="--n:${n}" aria-hidden="true">${h}${o.ov || ''}</div>`;
+}
+function insSlides() {
+  const P = '<i class="dg-p"></i>', bad = '<i class="dg-m bad">✕</i>', ok = '<i class="dg-m ok">✓</i>';
+  const fl = (cls, r, c, inner, r2, c2) => `<i class="dg-f ${cls}" style="--r:${r};--c:${c}${r2 == null ? '' : `;--r2:${r2};--c2:${c2}`}">${inner}</i>`;
+  const E = '.....';
+  return [
+    { t: T('Jedna osoba w wierszu i w kolumnie'), p: T('W każdym wierszu i w każdej kolumnie stoi dokładnie jedna postać. Ofiara też się liczy.'),
+      f: dgBoard([E, '..P..', E, E, E], { s: ['..h..', 'hh.hh', '..h..', '..h..', '..h..'], ov: fl('mv', 1, 4, P, 3, 0) + fl('a1', 1, 4, bad) + fl('a2', 3, 0, ok) }) },
+    { t: T('Na przedmiotach nikt nie stoi'), p: T('Pole z przedmiotem jest zajęte. Postać może stanąć tylko na pustym polu.'),
+      f: dgBoard(['..t..', '.k...', '....g', '.b...', E], { ov: fl('mv', 0, 2, P, 2, 2) + fl('a1', 0, 2, bad) + fl('a2', 2, 2, ok) }) },
+    { t: T('„Obok” znaczy bokiem'), p: T('„Obok” to pole stykające się bokiem i leżące w tej samej strefie. Po skosie i przez granicę strefy się nie liczy.'),
+      f: dgBoard([E, '.XvX.', '.vcX.', '.XvX.', E], { z: ['00011', '00011', '00011', '00011', '00011'], s: [E, '.rgr.', '.g.r.', '.rgr.', E] }) },
+    { t: T('Północ jest u góry'), p: T('„Na południowy wschód od X” znaczy: w dowolnym niższym wierszu i w dowolnej kolumnie bardziej na prawo niż X.'),
+      f: dgBoard([E, '.Q...', E, E, E], { s: [E, E, '..ggg', '..ggg', '..ggg'],
+        ov: fl('', 0, 4, '<svg viewBox="0 0 20 30"><path d="M10 1 16 13H12V18H8V13H4Z" fill="#a3231b"/><text x="10" y="29" text-anchor="middle" font-size="11" font-weight="700" fill="#a3231b" font-family="Courier New,monospace">N</text></svg>')
+          + fl('', 2, 2, '<svg viewBox="0 0 20 20"><path d="M3 3 16 16M16 16H8M16 16V8" fill="none" stroke="#1f5c3f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>') }) },
+    { t: T('Kto zabił'), p: T('Ofiara była w swojej strefie sam na sam z dokładnie jednym podejrzanym. To on jest mordercą. Strefy oddzielają grube linie.'),
+      f: dgBoard(['P....', '....P', '.V...', '..S..', '...P.'], { z: ['00011', '00011', '22211', '22233', '22233'], s: [E, E, 'rrr..', 'rrr..', 'rrr..'] }) },
+    { t: T('Stawianie na planie'), p: T('Kliknij zdjęcie osoby, potem pole planu. Możesz też przeciągnąć zdjęcie: myszką od razu, palcem po krótkim przytrzymaniu.'),
+      f: dgBoard([E, E, E, E, '.PPP.'], { z: ['00000', '00000', '00000', '00000', 'ttttt'],
+        ov: fl('sel', 4, 2, '') + fl('app', 1, 3, P) + fl('tap', 4, 2, '<i class="dg-t"></i>', 1, 3) }) },
+    { t: T('Krzyżyki i ołówek'), p: T('Kliknięcie pustego pola stawia krzyżyk. Z włączonym ołówkiem wybrana osoba zostawia w polu swój skrót, np. AN.'),
+      f: dgBoard(['x.P.', '..x.', '.n..', 'x...']) },
+    { t: T('Zeznania'), p: T('Każda osoba ma swoje zeznanie. Zeznania i pozycje podejrzysz w Kartotece: zakładka przy prawej krawędzi albo klawisz K.'),
+      f: `<div class="dg-card" aria-hidden="true"><div class="ph">${P}</div><div class="ln"><i></i><i></i><i></i><i></i></div><em>${T('Kartoteka')}</em><kbd>K</kbd></div>` },
+    { t: T('Finał'), p: T('Gdy wszyscy stoją na planie, kliknij „Złóż wniosek”. Jeśli coś się nie zgadza, gra pokaże, czyje zeznanie. Jeśli wszystko pasuje, wskazujesz mordercę.'),
+      f: dgBoard(['..P..', 'P....', '....P', '.P...', '...P.'], { cls: 'sm' }) + `<div class="dg-btn" aria-hidden="true">${T('Złóż wniosek')}</div>` }
+  ];
+}
 function showRules() {
+  const SL = insSlides();
+  const b = modal(`<button class="x" type="button" aria-label="${T('Zamknij')}">×</button>
+    <div class="ins"><div class="ins-k"></div><div class="ins-fig"></div><div class="ins-tx" aria-live="polite"><h3></h3><p></p></div>
+    <div class="ins-nav"><button class="tb" type="button">${T('‹ Wstecz')}</button><span class="ins-dots" aria-hidden="true"></span><button class="tb report" type="button"></button></div>
+    <button class="ins-more" type="button">${T('Pełna instrukcja tekstem')}</button></div>`, 'ins-mod');
+  const q = x => b.querySelector(x), [bp, bn] = b.querySelectorAll('.ins-nav .tb');
+  let i = 0;
+  const show = n => {
+    i = Math.max(0, Math.min(SL.length - 1, n));
+    q('.ins-k').textContent = T('Instrukcja · {0} z {1}', i + 1, SL.length);
+    q('.ins-fig').innerHTML = SL[i].f; q('.ins-tx h3').textContent = SL[i].t; q('.ins-tx p').textContent = SL[i].p;
+    q('.ins-dots').innerHTML = SL.map((_, k) => `<i${k === i ? ' class="on"' : ''}></i>`).join('');
+    bp.disabled = i === 0; bn.textContent = i === SL.length - 1 ? T('Do dzieła ▶') : T('Dalej ›');
+  };
+  bp.onclick = () => { SND.play('page'); show(i - 1); };
+  bn.onclick = () => { if (i === SL.length - 1) { closeModal(b); return; } SND.play('page'); show(i + 1); };
+  q('.ins-more').onclick = () => { closeModal(b); showRulesText(); };
+  const onKey = e => {
+    if (!b.isConnected) { document.removeEventListener('keydown', onKey); return; }
+    if (e.key === 'ArrowRight') bn.click(); else if (e.key === 'ArrowLeft' && !bp.disabled) bp.click();
+  };
+  document.addEventListener('keydown', onKey);
+  let sx = null, sy = 0;
+  b.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' && !e.target.closest('button')) { sx = e.clientX; sy = e.clientY; } });
+  b.addEventListener('pointerup', e => {
+    if (sx == null) return;
+    const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) { if (dx < 0) bn.click(); else if (!bp.disabled) bp.click(); }
+  });
+  b.addEventListener('pointercancel', () => { sx = null; });
+  show(0);
+}
+function showRulesText() {
   modal(`<button class="x" aria-label="${T('Zamknij')}">×</button>` + TH('rules', `<h3>Instrukcja dla prowadzącego</h3>
   <ol>
     <li>W każdym wierszu i w każdej kolumnie stoi dokładnie jedna postać. Ofiara też.</li>
